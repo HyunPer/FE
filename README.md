@@ -44,7 +44,7 @@
 ## 구조
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph Car["차량 (Pleos Connect · Android Automotive)"]
         SDK["Vehicle SDK<br/>착석 · 기어 · 브레이크 · 핸들 각도"]
         NAVI["NaviHelper<br/>회전 안내 · 주의 구간 · 도착"]
